@@ -8,7 +8,7 @@
 👉 [最新版をダウンロード（Releasesページへ）](https://github.com/bb-freesoft/bbremote/releases/latest)
 
 ## 動作環境
-- Windows 10 / 11
+- Windows 10 / 11、Android
 - exe単体で動作します。
 
 ## 使い方
